@@ -1,0 +1,6 @@
+*.o
+fixed
+bsp
+test.sh
+log.txt
+resultado.txt
